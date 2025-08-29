@@ -1,0 +1,13 @@
+.bg-container {
+    background-image:url("https://img.freepik.com/free-photo/beautiful-girl-standing-boat-looking-mountains-ratchaprapha-dam-khao-sok-national-park-surat-thani-province-thailand_335224-849.jpg?t=st=1756483146~exp=1756486746~hmac=4cb549fb550b71778d8d5857e51e35486f251f9744ddf7108abf818fcfa82b52&w=1480");
+    background-size:cover;
+    height:100vh;
+}
+.card1{
+    background-color:white;
+    text-align:center;
+    padding:20px;
+    border-top-right-radius:40px;
+    border-top-left-radius:40px;
+    
+}
